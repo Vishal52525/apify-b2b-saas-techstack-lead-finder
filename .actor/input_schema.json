@@ -21,6 +21,7 @@
     "concurrency": {
       "title": "Concurrent Workers",
       "type": "integer",
+      "description": "Number of B2B company domains audited concurrently per batch (1 to 15).",
       "default": 5,
       "minimum": 1,
       "maximum": 15
