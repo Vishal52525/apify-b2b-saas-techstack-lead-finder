@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-saas-techstack-lead-finder",
+  "title": "B2B SaaS Tech Stack, Cost Estimator & Lead Email Finder",
+  "description": "Detect expensive SaaS tools (HubSpot, Intercom, Zendesk, Salesforce, Segment, Klaviyo, Hotjar, WATI, Calendly, Typeform) on any list of B2B websites, extract public contact emails & socials, and generate personalized savings hooks.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile"
+}

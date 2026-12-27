@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Tech Stack & Lead Dataset",
+  "description": "CRM-ready company records with detected paid SaaS tools, open-source swaps, public contact emails, social links, and outreach hooks.",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Enriched B2B Leads (JSON / CSV)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

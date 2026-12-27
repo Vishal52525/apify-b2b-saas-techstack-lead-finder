@@ -1,0 +1,13 @@
+{
+  "name": "apify-b2b-saas-techstack-lead-finder",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Detect installed B2B SaaS tech stacks (HubSpot, Intercom, Salesforce, Segment, Klaviyo, WATI, Calendly), extract public business emails & social handles, and compute open-source replacement savings.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "B2B SaaS Tech Stack & Lead Finder Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Company Domains or URLs",
+      "type": "array",
+      "description": "List of B2B company domains or URLs to inspect (e.g. acme.com, https://99plug.com).",
+      "editor": "stringList",
+      "default": ["https://99plug.com"]
+    },
+    "teamSeatsEstimate": {
+      "title": "Estimated Team Seats (for SaaS Savings Math)",
+      "type": "integer",
+      "description": "Seat count used to model estimated monthly closed-SaaS spend and open-source swap savings.",
+      "default": 15,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "concurrency": {
+      "title": "Concurrent Workers",
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 15
+    }
+  },
+  "required": ["domains"]
+}
